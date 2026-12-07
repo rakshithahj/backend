@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f8f6ff;
+  color: #39245f;
+}
+
+/* NAVBAR */
+
+nav, .navbar {
+  min-height: 75px;
+  padding: 18px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255,255,255,0.9);
+  box-shadow: 0 3px 20px rgba(70,40,110,0.07);
+}
+
+nav a, .navbar a {
+  text-decoration: none;
+  color: #594080;
+  font-weight: 500;
+  margin: 0 12px;
+  transition: 0.3s;
+}
+
+nav a:hover, .navbar a:hover {
+  color: #9a6bea;
+}
+
+/* DASHBOARD */
+
+.dashboard-page {
+  min-height: 100vh;
+  padding: 55px 7%;
+  background:
+    radial-gradient(circle at 10% 15%, rgba(190,160,255,.3), transparent 30%),
+    radial-gradient(circle at 90% 85%, rgba(220,190,255,.35), transparent 30%),
+    linear-gradient(135deg,#f8f6ff,#eee9ff,#fff);
+}
+
+.dashboard-page h1 {
+  color: #39245f;
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.dashboard-page p {
+  color: #77708b;
+  margin-bottom: 25px;
+}
+
+.dashboard-card {
+  background: rgba(255,255,255,.85);
+  backdrop-filter: blur(15px);
+  border: 1px solid white;
+  border-radius: 22px;
+  padding: 30px;
+  box-shadow: 0 10px 35px rgba(100,75,150,.09);
+  transition: .3s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 40px rgba(100,75,150,.16);
+}
+
+/* GENERAL PAGES */
+
+.page-container {
+  min-height: 100vh;
+  padding: 45px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background:
+    radial-gradient(circle at top left, #eee4ff, transparent 40%),
+    linear-gradient(135deg,#faf8ff,#f0eaff);
+}
+
+/* BOOKING FORM */
+
+.form-card {
+  width: 100%;
+  max-width: 600px;
+  padding: 40px;
+  border-radius: 25px;
+  background: rgba(255,255,255,.94);
+  box-shadow: 0 15px 50px rgba(83,55,130,.12);
+  border: 1px solid white;
+}
+
+.form-card h1 {
+  font-size: 29px;
+  color: #39245f;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.form-card label {
+  display: block;
+  color: #594080;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 17px 0 8px;
+}
+
+.form-card input,
+.form-card select,
+.form-card textarea {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  border: 1px solid #e3d9f5;
+  border-radius: 12px;
+  background: #fcfaff;
+  color: #39245f;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: .3s;
+}
+
+.form-card input:focus,
+.form-card select:focus,
+.form-card textarea:focus {
+  border-color: #9870dc;
+  box-shadow: 0 0 0 3px rgba(152,112,220,.12);
+}
+
+.form-card textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.form-card button,
+button {
+  border: none;
+  border-radius: 12px;
+  padding: 13px 22px;
+  background: linear-gradient(135deg,#7951bd,#a47be7);
+  color: white;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.form-card button {
+  width: 100%;
+  margin-top: 15px;
+}
+
+.form-card button:hover,
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(121,81,189,.25);
+}
+
+button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* MY APPOINTMENTS */
+
+.appointment-card {
+  background: white;
+  border: 1px solid #eee5fb;
+  border-radius: 18px;
+  padding: 25px;
+  margin: 18px auto;
+  max-width: 850px;
+  box-shadow: 0 8px 25px rgba(83,55,130,.08);
+}
+
+.appointment-card h3 {
+  color: #49316e;
+  margin-bottom: 12px;
+}
+
+.appointment-card p {
+  color: #77708b;
+  margin: 9px 0;
+}
+
+.appointment-card button {
+  margin: 12px 8px 0 0;
+}
+
+.form-card p {
+  margin-top: 15px;
+  color: #65469a;
+  font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+  .dashboard-page {
+    padding: 30px 18px;
+  }
+
+  .dashboard-page h1 {
+    font-size: 28px;
+  }
+
+  .page-container {
+    padding: 25px 14px;
+  }
+
+  .form-card {
+    padding: 25px 20px;
+  }
+
+  nav, .navbar {
+    padding: 15px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
